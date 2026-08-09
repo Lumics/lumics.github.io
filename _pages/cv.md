@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-Updated January 2026.
+Updated August 2026.
 
 Education 🎓
 ======
@@ -84,6 +84,27 @@ Education 🎓
 Work experience 💼
 ======
 
+<!-- Emerald Technology Ventures -->
+<div style="display:flex;">
+  <div style="flex:0.5; padding-right:5%">
+    <img src="{{ site.url }}/images/resume/emerald.png" alt="Emerald Technology Ventures" style="align:left; border: 1px solid #d3d3d3; border-style: outset;">
+  </div>
+  <div style="flex:4;">
+    <p style="margin:0px">
+      <b style="font-size: 130%;">Emerald Technology Ventures</b>
+      <span style="float:right; font-size:80%; color:#7a7a7a;">Jul 2026 – Present</span>
+    </p>
+    <div style="color:#7a7a7a; margin-bottom:0.3em;">Zurich</div>
+    Investment Manager, Physical AI &amp; Robotics
+    <div style="color:#7a7a7a">
+      • Source, evaluate, and support innovative physical AI and robotics start-ups across the full investment process, from early diligence to exit. <br/>
+      • Apply hands-on field engineering experience to technical due diligence and portfolio support. <br/>
+      • Assess whether robotics technology translates into measurable customer value, not just an impressive demo.
+    </div>
+  </div>
+</div>
+<hr style="height:1em; margin:0em; visibility:hidden;" />
+
 <!-- ANYbotics Leader -->
 <div style="display:flex;">
   <div style="flex:0.5; padding-right:5%">
@@ -92,13 +113,13 @@ Work experience 💼
   <div style="flex:4;">
     <p style="margin:0px">
       <b style="font-size: 130%;">ANYbotics AG</b>
-      <span style="float:right; font-size:80%; color:#7a7a7a;">Jun 2021 – Present</span>
+      <span style="float:right; font-size:80%; color:#7a7a7a;">Jun 2021 – Jul 2026</span>
     </p>
     <div style="color:#7a7a7a; margin-bottom:0.3em;">Zurich</div>
     <div style="color:#7a7a7a; margin-bottom:0.5em; font-style:italic;">Driving industrial adoption strategy for autonomous robotics across global markets.</div>
     <p style="margin:0px; margin-top:0.5em;">
       <b>Robotics Field Engineering Leader</b>
-      <span style="float:right; font-size:80%; color:#7a7a7a;">Mar 2023 – Present</span>
+      <span style="float:right; font-size:80%; color:#7a7a7a;">Apr 2023 – Jul 2026</span>
     </p>
     <div style="color:#7a7a7a">
       • Recruited and lead a team of 15 engineers, implementing mentorship programs and performance KPIs that increased efficiency during a 3x company headcount expansion. <br/>
@@ -110,7 +131,7 @@ Work experience 💼
     </div>
     <p style="margin:0px; margin-top:1em;">
       <b>Robotics Field Engineer</b>
-      <span style="float:right; font-size:80%; color:#7a7a7a;">Jun 2021 – Mar 2023</span>
+      <span style="float:right; font-size:80%; color:#7a7a7a;">Jun 2021 – Apr 2023</span>
     </p>
     <div style="color:#7a7a7a">
       • Led customer projects and developed software in Python & C++ for customer-specific needs. <br/>
