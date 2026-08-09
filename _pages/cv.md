@@ -97,9 +97,9 @@ Work experience 💼
     <div style="color:#7a7a7a; margin-bottom:0.3em;">Zurich</div>
     Investment Manager, Physical AI &amp; Robotics
     <div style="color:#7a7a7a">
-      • Source, evaluate, and support innovative physical AI and robotics start-ups across the full investment process, from early diligence to exit. <br/>
-      • Apply hands-on field engineering experience to technical due diligence and portfolio support. <br/>
-      • Assess whether robotics technology translates into measurable customer value, not just an impressive demo.
+      • Source and evaluate physical AI and robotics start-ups, from first meeting to exit. <br/>
+      • Bring field engineering experience into technical due diligence. <br/>
+      • Judge robots on real customer value, not just a demo or a first PoC.
     </div>
   </div>
 </div>
