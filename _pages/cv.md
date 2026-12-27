@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-Updated August 2026.
+Updated December 2026.
 
 Education 🎓
 ======
@@ -97,6 +97,7 @@ Work experience 💼
     <div style="color:#7a7a7a; margin-bottom:0.3em;">Zurich</div>
     Investment Manager, Physical AI &amp; Robotics
     <div style="color:#7a7a7a">
+      • Closed first investment in under five months: sourced Enact Intelligence (force-sensing robotics, Zurich), drove the deal forward and was part of the deal team. <br/>
       • Source and evaluate physical AI and robotics start-ups, from first meeting to exit. <br/>
       • Bring field engineering experience into technical due diligence. <br/>
       • Judge robots on real customer value, not just a demo or a first PoC.
