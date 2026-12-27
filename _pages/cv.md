@@ -137,7 +137,7 @@ Work experience 💼
     </p>
     <div style="color:#7a7a7a">
       • Led customer projects, developing tailored software in Python and C++. <br/>
-      • Managed global deployments and trainings in complex industrial environments. <br/>
+      • Managed global deployments and trainings at industrial sites with strict safety rules, bringing operators on board. <br/>
       • Delivered presentations and demos to Fortune 500 executives. <br/>
       • Helped prioritize product investments based on customer demand.
     </div>
