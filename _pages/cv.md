@@ -123,22 +123,19 @@ Work experience 💼
       <span style="float:right; font-size:80%; color:#7a7a7a;">Apr 2023 – Jul 2026</span>
     </p>
     <div style="color:#7a7a7a">
-      • Recruited and lead a team of 15 engineers, implementing mentorship programs and performance KPIs that increased efficiency during a 3x company headcount expansion. <br/>
-      • Built and scaled CS and Field functions from scratch, leading US expansion and industrial rollout strategy. <br/>
-      • Shaped product direction by aligning PM, R&D, and customer input to improve market fit. <br/>
-      • Rolled out tools and digital workflows used by all customers and over 200 employees. <br/>
-      • Orchestrated resource planning and budget tracking systems, enabling data-driven decision-making. <br/>
-      • Directed end-to-end integration of autonomous systems into industrial workflows, synchronizing Production, Software, and external partners.
+      • Co-built the Customer Success and Field functions and led the US expansion. <br/>
+      • Led a team of 15 engineers (8 direct reports) and recruited more than 10 as headcount grew 3x. <br/>
+      • Rolled out digital tools and online training for all customers and over 200 employees, and streamlined resource planning. <br/>
+      • Shaped product direction with PM and R&D, and directed robot integration into industrial workflows.
     </div>
     <p style="margin:0px; margin-top:1em;">
       <b>Robotics Field Engineer</b>
       <span style="float:right; font-size:80%; color:#7a7a7a;">Jun 2021 – Apr 2023</span>
     </p>
     <div style="color:#7a7a7a">
-      • Led customer projects and developed software in Python & C++ for customer-specific needs. <br/>
-      • Led global deployments and trainings, enabling scalable automation in complex industrial environments. <br/>
-      • Delivered presentations and demos to Fortune 500 executives from production and tech companies. <br/>
-      • Contributed to product investment prioritization based on customer demand and strategic impact.
+      • Managed global deployments and trainings to enhance automation in complex industrial settings, meeting strict safety rules and bringing operators on board. <br/>
+      • Delivered presentations and demos to Fortune 500 executives. <br/>
+      • Led customer projects, developing tailored software in Python and C++.
     </div>
   </div>
 </div>
@@ -157,10 +154,9 @@ Work experience 💼
     <div style="color:#7a7a7a; margin-bottom:0.3em;">Stäfa</div>
     Field Application Engineer
     <div style="color:#7a7a7a">
-      • Acted as central interface between Global Management, Sales, and Production, ensuring customized sensor solutions aligned with international growth targets. <br/>
-      • Translated international customer requirements into technical specifications, driving development of new sensor solutions for high-growth industrial applications. <br/>
-      • Supported customers and internal teams worldwide, with key focus on South Korea, China and Japan. <br/>
-      • Developed prototypes using Solidworks, 3D printing, and microcontrollers to showcase sensor capabilities.
+      • Supported key customers worldwide with customized sensor solutions, focusing on South Korea, China, and Japan. <br/>
+      • Led customer projects across Management, Sales, and Production, and helped develop new sensor solutions. <br/>
+      • Built first prototypes using embedded programming, IoT, Solidworks, and 3D printing.
     </div>
   </div>
 </div>
