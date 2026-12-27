@@ -177,7 +177,8 @@ Work experience 💼
     </p>
     Master Thesis Project
     <div style="color:#7a7a7a">
-      Developed a versatile spray nozzle for mobile autonomous robots with real‑time feedback using computer vision and mechatronic systems.
+      Developed a versatile spray nozzle for mobile autonomous robots with real‑time feedback using computer vision and mechatronic systems. <br/>
+      The work led to a published Disney patent application: <a href="https://patents.google.com/patent/US20200222929">Smart spray painting nozzle and calibration method for use with mobile robots</a>.
     </div>
   </div>
 </div>
