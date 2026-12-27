@@ -97,7 +97,7 @@ Work experience 💼
     <div style="color:#7a7a7a; margin-bottom:0.3em;">Zurich</div>
     Investment Manager, Physical AI &amp; Robotics
     <div style="color:#7a7a7a">
-      • First investment: Enact Intelligence (force-sensing robotics, Zurich), closed within five months of joining. <br/>
+      • First investment closed within five months: Enact Intelligence. <br/>
       • Source and evaluate physical AI and robotics start-ups, from first meeting to exit. <br/>
       • Bring field engineering experience into technical due diligence. <br/>
       • Judge robots on real customer value, not just a demo or a first PoC.
