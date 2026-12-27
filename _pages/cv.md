@@ -127,6 +127,7 @@ Work experience 💼
       • Led a team of 15 engineers (8 direct reports) and recruited more than 10 during a 3x company headcount expansion. <br/>
       • Introduced resource planning for people, robots, and tools across constantly shifting projects. <br/>
       • Rolled out tools and digital workflows used by all customers and over 200 employees. <br/>
+      • Created online training for all employees and customers, from video production to administration. <br/>
       • Shaped product direction by aligning PM, R&D, and customer input. <br/>
       • Directed the integration of autonomous systems into industrial workflows with Production, Software, and external partners.
     </div>
