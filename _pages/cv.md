@@ -125,7 +125,7 @@ Work experience 💼
     <div style="color:#7a7a7a">
       • Co-built the Customer Success and Field functions from scratch, leading US expansion and industrial rollout. <br/>
       • Led a team of 15 engineers (8 direct reports) and recruited more than 10 during a 3x company headcount expansion. <br/>
-      • Introduced resource planning for people, robots, and tools across constantly shifting projects. <br/>
+      • Streamlined resource planning by moving people, robots, and tools onto online platforms. <br/>
       • Rolled out tools and digital workflows used by all customers and over 200 employees. <br/>
       • Created online training for all employees and customers, from video production to administration. <br/>
       • Shaped product direction by aligning PM, R&D, and customer input. <br/>
