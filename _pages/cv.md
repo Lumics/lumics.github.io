@@ -133,7 +133,7 @@ Work experience 💼
       <span style="float:right; font-size:80%; color:#7a7a7a;">Jun 2021 – Apr 2023</span>
     </p>
     <div style="color:#7a7a7a">
-      • Managed global deployments and trainings at industrial sites with strict safety rules, bringing operators on board. <br/>
+      • Managed global deployments and trainings to enhance automation in complex industrial settings, meeting strict safety rules and bringing operators on board. <br/>
       • Delivered presentations and demos to Fortune 500 executives. <br/>
       • Led customer projects, developing tailored software in Python and C++.
     </div>
