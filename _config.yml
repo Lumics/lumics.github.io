@@ -22,7 +22,7 @@ repository               : "lumics.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "profile.jpg"
   name             : "Maurin Dai"
   pronouns         : # example: "she/her"  
   bio              : "Investment Manager, Physical AI & Robotics at Emerald VC. MBA and MSc Mechanical Engineering, ETH Zurich."
@@ -139,8 +139,8 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 :  # Social media default site image
-og_description           :  # Social media default site image description
+og_image                 : "profile.jpg" # Social media default site image, in /images/
+og_description           : "Investment Manager, Physical AI & Robotics at Emerald VC. MBA and MSc Mechanical Engineering, ETH Zurich." # Default description for search results and link previews; same text as author.bio
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
